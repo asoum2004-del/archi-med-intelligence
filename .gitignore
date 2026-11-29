@@ -1,11 +1,19 @@
 node_modules/
 .env
 .owner-access.txt
+
+# Database
 data/*.sqlite
 data/*.sqlite-shm
 data/*.sqlite-wal
+
+# User uploads and backups
 data/uploads/*
-!data/uploads/.gitkeep
 backups/
+
+# System files
 .DS_Store
+
+# Ignore local data
 data/
+data/**
