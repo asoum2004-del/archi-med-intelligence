@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102d46">
+<title>ARCHI-MED INTELLIGENCE</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="welcome" class="welcome">
+  <nav class="welcome-nav"><div class="brand">ARCHI-MED <span>INTELLIGENCE</span></div><select id="welcomeLang" aria-label="Language"><option value="fr">Français</option><option value="ar">العربية</option><option value="en">English</option></select></nav>
+  <div class="welcome-hero">
+    <div class="welcome-copy"><div class="eyebrow">RESEARCH · ARCHITECTURE · INNOVATION</div>
+      <h1 data-i18n="welcomeTitle">Un seul espace pour toute votre recherche.</h1>
+      <p data-i18n="welcomeText">Explorez votre sujet, vérifiez vos sources, organisez votre PFE et rédigez votre mémoire dans un environnement académique intégré.</p>
+      <button id="enterDemo" class="btn primary" data-i18n="demoButton">Découvrir l’espace de démonstration</button>
+      <p class="small muted" data-i18n="welcomeFoot">Espace personnel · Recherche scientifique · Gestion documentaire</p>
+    </div>
+    <div class="welcome-image"><div class="image-overlay"><b>RESEARCH WORKSPACE</b><span>Evidence · Design · Knowledge</span></div></div>
+  </div>
+  <div class="welcome-features">
+    <article><span>01</span><b data-i18n="feature1">Découverte du sujet</b><p data-i18n="feature1Text">Comparer des pistes avant de choisir un sujet définitif.</p></article>
+    <article><span>02</span><b data-i18n="feature2">Recherche scientifique</b><p data-i18n="feature2Text">Organiser les références et vérifier les métadonnées.</p></article>
+    <article><span>03</span><b data-i18n="feature3">Mémoire et fichiers</b><p data-i18n="feature3Text">Rédiger, classer, partager et sauvegarder au même endroit.</p></article>
+  </div>
+  <footer>ARCHI-MED INTELLIGENCE · Academic workspace</footer>
+</div>
+
+<div id="app" class="app hidden">
+  <aside class="sidebar">
+    <div class="brand side-brand">ARCHI-MED <span>INTELLIGENCE</span></div>
+    <div class="profile"><small data-i18n="academicProfile">PROFIL ACADÉMIQUE</small><strong id="studentName">Asma Abdessamia</strong><span id="studentTrack">Master 2 — Architecture</span><span id="studentSupervisor">Encadrant : Yacine Rahman</span></div>
+    <nav id="navigation">
+      <div class="nav-label" data-i18n="workspace">ESPACE DE TRAVAIL</div>
+      <button class="nav active" data-view="dashboard"><i>▦</i><span data-i18n="dashboard">Tableau de bord</span></button>
+      <button class="nav" data-view="topics"><i>◎</i><span data-i18n="topics">Découverte du sujet</span></button>
+      <button class="nav" data-view="research"><i>⌕</i><span data-i18n="research">Recherche scientifique</span></button>
+      <button class="nav" data-view="plan"><i>☷</i><span data-i18n="plan">Plan de travail</span></button>
+      <button class="nav" data-view="thesis"><i>✎</i><span data-i18n="thesis">Mon mémoire</span></button>
+      <button class="nav" data-view="architecture"><i>⌂</i><span data-i18n="architecture">Analyse architecturale</span></button>
+      <button class="nav" data-view="innovation"><i>◇</i><span data-i18n="innovation">Innovation & Startup</span></button>
+      <button class="nav" data-view="vault"><i>▧</i><span data-i18n="vault">Coffre documentaire</span></button>
+      <button class="nav" data-view="assistant"><i>✧</i><span data-i18n="assistant">Assistant IA</span></button>
+      <button class="nav" data-view="supervisor"><i>◉</i><span data-i18n="supervisor">Espace encadrant</span></button>
+      <div class="nav-label" data-i18n="settings">PARAMÈTRES</div>
+      <button class="nav" data-view="profile"><i>⚙</i><span data-i18n="profile">Profil & paramètres</span></button>
+    </nav>
+    <div class="side-bottom"><span id="roleLabel">OWNER WORKSPACE</span><button id="logoutBtn" class="text-button" data-i18n="logout">Déconnexion</button></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">MASTER 2 · ARCHITECTURE</div><h1 id="pageTitle">Tableau de bord</h1><p id="pageSubtitle">Votre espace de recherche et de conception.</p></div><div class="top-actions"><select id="languageSelect"><option value="fr">FR</option><option value="ar">ع</option><option value="en">EN</option></select><button id="backupBtn" class="btn secondary" data-i18n="backup">Télécharger ma sauvegarde</button></div></header>
+
+    <section class="view active" id="dashboard">
+      <div class="hero-panel"><div><div class="eyebrow light">YOUR ACADEMIC WORKSPACE</div><h2 data-i18n="heroTitle">De la première question à la soutenance.</h2><p data-i18n="heroText">Un environnement unique pour chercher, analyser, concevoir, rédiger et conserver votre travail.</p></div><div class="hero-orbit">A / M</div></div>
+      <div class="kpis"><article><small data-i18n="topicIdeas">PISTES DE SUJETS</small><strong id="kpiTopics">0</strong><span data-i18n="topicIdeasSub">à explorer</span></article><article><small data-i18n="references">RÉFÉRENCES</small><strong id="kpiRefs">0</strong><span data-i18n="referencesSub">enregistrées</span></article><article><small data-i18n="tasksDone">TÂCHES TERMINÉES</small><strong id="kpiTasks">0</strong><span data-i18n="tasksSub">sur votre plan</span></article><article><small data-i18n="filesCount">FICHIERS</small><strong id="kpiFiles">0</strong><span data-i18n="filesSub">dans votre coffre</span></article></div>
+      <div class="two-col"><article class="panel"><div class="panel-head"><div><h3 data-i18n="nextSteps">Votre travail en cours</h3><p data-i18n="nextStepsText">Les prochaines étapes de votre organisation.</p></div><button class="text-button" data-go="plan" data-i18n="viewPlan">Voir le plan →</button></div><div id="dashboardTasks" class="task-preview"></div></article><article class="panel"><div class="panel-head"><div><h3 data-i18n="researchHealth">Qualité de la recherche</h3><p data-i18n="researchHealthText">Sources et traçabilité.</p></div></div><div class="quality-meter"><div class="meter-circle" id="qualityCircle"><b id="qualityValue">0%</b></div><div><b data-i18n="qualityNote">Références documentées</b><p class="muted" data-i18n="qualityHelp">Vérifiez les DOI, les auteurs, les dates et le contenu original avant citation.</p></div></div></article></div>
+      <article class="panel"><div class="panel-head"><div><h3 data-i18n="quickAccess">Accès rapide</h3><p data-i18n="quickAccessText">Continuez votre travail sans changer d’application.</p></div></div><div class="quick-grid"><button data-go="topics">◎ <span data-i18n="exploreTopic">Explorer un sujet</span></button><button data-go="research">⌕ <span data-i18n="findSources">Chercher des sources</span></button><button data-go="thesis">✎ <span data-i18n="writeChapter">Rédiger un chapitre</span></button><button data-go="vault">▧ <span data-i18n="addFiles">Ajouter des fichiers</span></button></div></article>
+    </section>
+
+    <section class="view" id="topics">
+      <div class="section-intro"><div><div class="eyebrow">01 · TOPIC DISCOVERY</div><h2 data-i18n="topicTitle">Explorer avant de décider.</h2><p data-i18n="topicIntro">Aucun sujet n’est présélectionné. Ajoutez vos pistes, documentez-les et comparez-les.</p></div></div>
+      <div class="panel"><h3 data-i18n="addTopic">Ajouter une piste de recherche</h3><div class="form-grid"><label><span data-i18n="topicName">Titre provisoire</span><input id="topicName" placeholder="Ex. Architecture hospitalière résiliente"></label><label><span data-i18n="domain">Domaine</span><input id="topicDomain" placeholder="Architecture, santé, environnement..."></label><label class="full"><span data-i18n="problem">Problématique envisagée</span><textarea id="topicProblem" rows="3"></textarea></label><label><span data-i18n="innovation">Piste d’innovation</span><input id="topicInnovation"></label><label><span data-i18n="feasibility">Faisabilité (1–5)</span><select id="topicFeasibility"><option value="1">1 — faible</option><option value="2">2</option><option value="3" selected>3 — moyenne</option><option value="4">4</option><option value="5">5 — élevée</option></select></label><label class="full"><span data-i18n="topicSources">Sources ou preuves à rechercher</span><textarea id="topicSources" rows="2"></textarea></label></div><button id="addTopicBtn" class="btn primary" data-i18n="saveTopic">Enregistrer cette piste</button></div>
+      <div class="panel"><div class="panel-head"><div><h3 data-i18n="compareTopics">Comparer les pistes</h3><p data-i18n="compareTopicsText">Évaluez l’intérêt scientifique, la faisabilité, l’innovation et l’adéquation au parcours.</p></div></div><div id="topicList" class="topic-grid"></div></div>
+    </section>
+
+    <section class="view" id="research">
+      <div class="section-intro"><div><div class="eyebrow">02 · SCIENTIFIC RESEARCH</div><h2 data-i18n="researchTitle">Des références vérifiables.</h2><p data-i18n="researchIntro">Recherche de métadonnées bibliographiques Crossref. Le texte intégral et la pertinence doivent être vérifiés sur le site éditeur.</p></div></div>
+      <div class="panel"><h3 data-i18n="searchDatabase">Rechercher dans Crossref</h3><div class="search-row"><input id="academicQuery" placeholder="Mots-clés, titre, auteur…"><button id="searchAcademicBtn" class="btn primary" data-i18n="search">Rechercher</button></div><div id="academicResults" class="results-list"></div></div>
+      <div class="panel"><h3 data-i18n="myLibrary">Ma bibliothèque</h3><div id="referenceList" class="results-list empty-state">Aucune référence enregistrée.</div></div>
+      <div class="note" data-i18n="apaNote">Style par défaut : APA 7. Une métadonnée Crossref ne prouve pas à elle seule qu’un article soutient votre affirmation. Vérifiez le document original, les pages et le DOI.</div>
+    </section>
+
+    <section class="view" id="plan">
+      <div class="section-intro"><div><div class="eyebrow">03 · PROJECT MANAGEMENT</div><h2 data-i18n="planTitle">Plan de travail évolutif.</h2><p data-i18n="planIntro">Trame de travail générale inspirée de votre plan prévisionnel. Les phases et tâches sont modifiables et ne fixent aucun sujet.</p></div><button id="addTaskBtn" class="btn primary" data-i18n="addTask">+ Ajouter une tâche</button></div>
+      <div id="phaseList" class="phase-list"></div>
+      <div class="panel"><h3 data-i18n="allTasks">Toutes les tâches</h3><div id="taskList" class="task-list"></div></div>
+    </section>
+
+    <section class="view" id="thesis">
+      <div class="section-intro"><div><div class="eyebrow">04 · MY THESIS</div><h2 data-i18n="thesisTitle">Mon mémoire de PFE.</h2><p data-i18n="thesisIntro">Un espace de rédaction centralisé, avec sauvegarde et partage contrôlé avec l’encadrant.</p></div><button id="addSectionBtn" class="btn secondary" data-i18n="addSection">+ Ajouter un chapitre</button></div>
+      <div class="editor-layout"><aside class="panel chapter-list"><h3 data-i18n="chapters">Chapitres</h3><div id="sectionList"></div></aside><article class="panel editor-panel"><div class="editor-toolbar"><input id="sectionTitle" placeholder="Titre du chapitre"><label class="share-check"><input type="checkbox" id="sectionShared"><span data-i18n="shareSupervisor">Partager avec l’encadrant</span></label></div><div class="rich-tools"><button data-cmd="bold"><b>B</b></button><button data-cmd="italic"><i>I</i></button><button data-cmd="underline"><u>U</u></button><button data-cmd="insertUnorderedList">• Liste</button><button data-cmd="insertOrderedList">1. Liste</button><button id="insertCitationBtn" data-i18n="insertCitation">Insérer citation</button></div><div id="thesisEditor" class="rich-editor" contenteditable="true" data-placeholder="Commencez à rédiger votre chapitre ici…"></div><div class="editor-footer"><span id="wordCount">0 mot</span><span id="saveStatus" class="muted">—</span><button id="saveSectionBtn" class="btn primary" data-i18n="save">Enregistrer</button></div><label class="notes-label"><span data-i18n="chapterNotes">Notes de travail</span><textarea id="sectionNotes" rows="3"></textarea></label></article></div>
+    </section>
+
+    <section class="view" id="architecture">
+      <div class="section-intro"><div><div class="eyebrow">05 · ARCHITECTURE STUDIO</div><h2 data-i18n="architectureTitle">Analyse architecturale et urbaine.</h2><p data-i18n="architectureIntro">Centralisez vos observations de site, données urbaines, programme et documents graphiques.</p></div></div>
+      <div class="panel"><h3 data-i18n="siteAnalysis">Fiche d’analyse du site</h3><div class="form-grid"><label><span data-i18n="site">Site / localisation</span><input id="siteName"></label><label><span data-i18n="context">Contexte urbain</span><textarea id="siteContext"></textarea></label><label><span data-i18n="access">Accessibilité et mobilité</span><textarea id="siteAccess"></textarea></label><label><span data-i18n="climate">Climat, orientation et environnement</span><textarea id="siteClimate"></textarea></label><label><span data-i18n="topography">Topographie et morphologie</span><textarea id="siteTopography"></textarea></label><label><span data-i18n="constraints">Contraintes</span><textarea id="siteConstraints"></textarea></label><label class="full"><span data-i18n="opportunities">Potentialités et opportunités</span><textarea id="siteOpportunities"></textarea></label></div><button id="saveSiteBtn" class="btn primary" data-i18n="saveAnalysis">Enregistrer l’analyse</button></div>
+      <div class="panel"><h3 data-i18n="architectureChecklist">Éléments à documenter</h3><div class="check-grid"><span>□ Morphologie urbaine</span><span>□ Réseau viaire et accès</span><span>□ Gabarits et densités</span><span>□ Ensoleillement et vents</span><span>□ Nuisances et risques</span><span>□ Équipements et services</span><span>□ Programme surfacique</span><span>□ Flux et relations fonctionnelles</span></div></div>
+    </section>
+
+    <section class="view" id="innovation">
+      <div class="section-intro"><div><div class="eyebrow">06 · INNOVATION LAB</div><h2 data-i18n="innovationTitle">Recherche appliquée et innovation.</h2><p data-i18n="innovationIntro">Définissez une innovation seulement après avoir identifié un besoin documenté et évalué sa faisabilité.</p></div></div>
+      <div class="panel"><div class="form-grid"><label class="full"><span data-i18n="problem">Problème / besoin démontré</span><textarea id="innovationProblem" rows="3"></textarea></label><label class="full"><span data-i18n="solution">Solution ou hypothèse d’innovation</span><textarea id="innovationSolution" rows="3"></textarea></label><label><span data-i18n="prototype">Prototype / méthode</span><textarea id="innovationPrototype"></textarea></label><label><span data-i18n="tests">Tests et indicateurs</span><textarea id="innovationTests"></textarea></label><label><span data-i18n="feasibility">Faisabilité technique</span><textarea id="innovationFeasibility"></textarea></label><label><span data-i18n="startup">Piste Startup / modèle économique</span><textarea id="innovationStartup"></textarea></label></div><button id="saveInnovationBtn" class="btn primary" data-i18n="save">Enregistrer</button></div>
+    </section>
+
+    <section class="view" id="vault">
+      <div class="section-intro"><div><div class="eyebrow">07 · PROJECT VAULT</div><h2 data-i18n="vaultTitle">Tous vos fichiers, au même endroit.</h2><p data-i18n="vaultIntro">Stockage serveur, classement, téléchargement et partage sélectif avec l’encadrant.</p></div></div>
+      <div class="panel"><h3 data-i18n="uploadFiles">Ajouter des documents</h3><div class="form-grid"><label class="full"><span data-i18n="chooseFiles">Sélectionner les fichiers</span><input id="filePicker" type="file" multiple></label><label><span data-i18n="category">Catégorie</span><select id="fileCategory"><option>Articles scientifiques</option><option>Normes et réglementation</option><option>Plans et dessins</option><option>Revit / BIM / CAD</option><option>Images et photographies</option><option>Présentations</option><option>Autres</option></select></label><label><span data-i18n="description">Description</span><input id="fileDescription"></label><label class="full share-check"><input type="checkbox" id="fileShared"><span data-i18n="shareSupervisor">Partager avec l’encadrant</span></label></div><button id="uploadBtn" class="btn primary" data-i18n="upload">Téléverser</button><p class="muted small" data-i18n="fileSafety">Les fichiers sont stockés sans exécution. Cette version ne fournit pas encore d’analyse antivirus : ne téléversez pas de fichiers suspects.</p></div>
+      <div class="panel"><div class="panel-head"><h3 data-i18n="storedFiles">Fichiers enregistrés</h3><button id="refreshFilesBtn" class="text-button" data-i18n="refresh">Actualiser</button></div><div id="storedFiles" class="file-list"></div></div>
+      <div class="note" data-i18n="fileFormats">Le stockage accepte les formats courants et les fichiers spécialisés (PDF, DOCX, XLSX, PPTX, images, DWG, DXF, RVT, IFC, SKP, OBJ, STL, ZIP…). Le stockage ne signifie pas que tous ces formats sont prévisualisables ou éditables dans le navigateur.</div>
+    </section>
+
+    <section class="view" id="assistant">
+      <div class="section-intro"><div><div class="eyebrow">08 · AI RESEARCH ASSISTANT</div><h2 data-i18n="assistantTitle">Un assistant pour raisonner, pas inventer.</h2><p data-i18n="assistantIntro">Aide à structurer une recherche, critiquer un texte, préparer des mots-clés et clarifier une méthode.</p></div></div>
+      <div class="panel"><label><span data-i18n="aiPrompt">Votre demande</span><textarea id="aiPrompt" rows="7" placeholder="Ex. Aide-moi à comparer ces trois pistes de PFE selon la pertinence scientifique, la faisabilité et l’innovation. N’invente aucune source."></textarea></label><button id="askAiBtn" class="btn primary" data-i18n="askAi">Interroger l’assistant</button><div id="aiAnswer" class="ai-answer"></div><p class="muted small" data-i18n="aiConfig">L’assistant nécessite une clé API configurée côté serveur. Sans configuration, les autres fonctions de la plateforme restent utilisables.</p></div>
+    </section>
+
+    <section class="view" id="supervisor">
+      <div class="section-intro"><div><div class="eyebrow">09 · SUPERVISOR SPACE</div><h2 data-i18n="supervisorTitle">Collaboration avec l’encadrant.</h2><p data-i18n="supervisorIntro">L’encadrant reçoit un lien séparé et ne voit que les éléments que vous avez explicitement partagés.</p></div></div>
+      <div id="ownerSupervisorPanel" class="panel"><h3 data-i18n="inviteSupervisor">Inviter l’encadrant</h3><p class="muted" data-i18n="inviteText">Créez un lien d’invitation limité à l’espace partagé. Ce lien est à usage unique et expire après 14 jours.</p><div class="search-row"><input id="supervisorLabel" value="Encadrant"><button id="createInviteBtn" class="btn primary" data-i18n="createInvite">Créer un lien d’invitation</button></div><div id="inviteResult" class="invite-result"></div></div>
+      <div class="panel"><h3 data-i18n="sharedItems">Éléments partagés</h3><div id="sharedSummary" class="results-list"></div></div>
+      <div class="panel"><h3 data-i18n="comments">Commentaires et retours</h3><div id="commentList" class="results-list"></div><div id="supervisorCommentForm" class="hidden"><textarea id="supervisorCommentText" rows="3" placeholder="Votre commentaire…"></textarea><button id="sendSupervisorComment" class="btn primary" data-i18n="sendComment">Envoyer le commentaire</button></div></div>
+    </section>
+
+    <section class="view" id="profile">
+      <div class="section-intro"><div><div class="eyebrow">10 · SETTINGS</div><h2 data-i18n="profileTitle">Profil et préférences.</h2><p data-i18n="profileIntro">Modifiez les informations académiques et les paramètres de travail.</p></div></div>
+      <div class="panel"><div class="form-grid"><label><span data-i18n="student">Étudiante</span><input id="profileStudent"></label><label><span data-i18n="level">Niveau</span><input id="profileLevel"></label><label><span data-i18n="specialization">Spécialité</span><input id="profileSpecialization"></label><label><span data-i18n="supervisorName">Encadrant</span><input id="profileSupervisor"></label><label><span data-i18n="year">Année universitaire</span><input id="profileYear"></label><label><span data-i18n="finalTopic">Sujet définitif (facultatif)</span><input id="profileTopic" placeholder="À définir après exploration"></label></div><button id="saveProfileBtn" class="btn primary" data-i18n="save">Enregistrer</button></div>
+      <div class="panel"><h3 data-i18n="backupRestore">Sauvegarde et restauration</h3><p class="muted" data-i18n="backupText">Téléchargez régulièrement une archive ZIP comprenant les données et fichiers. Conservez une copie séparée de la plateforme.</p><button id="backupBtn2" class="btn secondary" data-i18n="backup">Télécharger ma sauvegarde</button></div>
+      <div class="note" data-i18n="securityNote">Le lien propriétaire est une clé d’accès : toute personne qui l’obtient peut accéder à votre espace. Ne le partagez pas. Utilisez uniquement le lien d’invitation séparé pour l’encadrant.</div>
+    </section>
+
+    <footer class="app-footer">ARCHI-MED INTELLIGENCE · Research · Architecture · Knowledge</footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="/app.js"></script>
+</body></html>

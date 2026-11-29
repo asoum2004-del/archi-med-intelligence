@@ -1,0 +1,11 @@
+node_modules/
+.env
+.owner-access.txt
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+data/uploads/*
+!data/uploads/.gitkeep
+backups/
+.DS_Store
+data/
